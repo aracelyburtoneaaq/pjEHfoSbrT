@@ -1,0 +1,16 @@
+```python
+import random
+
+def generate_random_sentence():
+    subjects = ['I', 'You', 'He', 'She', 'They']
+    verbs = ['run', 'jump', 'eat', 'sleep', 'study']
+    adjectives = ['happy', 'sad', 'angry', 'tired', 'excited']
+
+    subject = random.choice(subjects)
+    verb = random.choice(verbs)
+    adjective = random.choice(adjectives)
+
+    return f"{subject} {verb} while feeling {adjective}."
+
+print(generate_random_sentence())
+```
